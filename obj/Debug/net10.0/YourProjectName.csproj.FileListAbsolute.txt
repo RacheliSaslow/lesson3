@@ -318,3 +318,4 @@ C:\Users\Yehuda Saslow\Desktop\רחלי\התמחות\תשפו\practyCode\practy3
 C:\Users\Yehuda Saslow\Desktop\רחלי\התמחות\תשפו\practyCode\practy3\TodoApi\obj\Debug\net10.0\YourProjectName.pdb
 C:\Users\Yehuda Saslow\Desktop\רחלי\התמחות\תשפו\practyCode\practy3\TodoApi\obj\Debug\net10.0\YourProjectName.genruntimeconfig.cache
 C:\Users\Yehuda Saslow\Desktop\רחלי\התמחות\תשפו\practyCode\practy3\TodoApi\obj\Debug\net10.0\ref\YourProjectName.dll
+C:\Users\Yehuda Saslow\Desktop\רחלי\התמחות\תשפו\practyCode\practy3\ToDoApi\obj\Debug\net10.0\YourProjectName.sourcelink.json
